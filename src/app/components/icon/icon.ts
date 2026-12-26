@@ -16,6 +16,6 @@ export class Icon {
     "arrow-left": "\uE048",
   };
 
-  name = input<keyof typeof this.ICONS>();
+  name = input<keyof typeof this.ICONS>("search");
   class = input<string>();
 }

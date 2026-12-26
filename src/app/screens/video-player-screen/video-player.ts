@@ -78,10 +78,7 @@ export class VideoPlayerScreen {
             if (!currentActivity) return;
 
             if (this.isFullscreen()) {
-              currentActivity
-                .getWindow()
-                .getInsetsController()
-                .show(android.view.WindowInsetsController.BEHAVIOR_DEFAULT);
+              currentActivity.getWindow()?.getInsetsController()?.show(android.view.WindowInsetsController.BEHAVIOR_DEFAULT);
 
               currentActivity.setRequestedOrientation(
                 android.content.pm.ActivityInfo.SCREEN_ORIENTATION_PORTRAIT,
